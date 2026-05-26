@@ -7,7 +7,7 @@ public class Main {
         SwingUtilities.invokeLater(new Runnable() {
             @Override
             public void run() {
-                // Instanciamos tu clase con sus variables intactas
+                // Instanciamos la clase con sus variables
                 VentanaPrincipal app = new VentanaPrincipal();
                 // Mostramos el Frame contenedor externo
                 app.mostrarVentana();
